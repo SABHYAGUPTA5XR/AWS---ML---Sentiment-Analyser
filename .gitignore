@@ -1,0 +1,19 @@
+# AWS Credentials & Secrets
+*.csv
+*.pem
+.env
+
+# Python files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual Environments (just in case you use one later)
+venv/
+env/
+.venv/
+
+# OS generated files
+.DS_Store
+Thumbs.db
